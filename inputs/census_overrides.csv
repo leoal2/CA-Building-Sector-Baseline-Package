@@ -1,0 +1,3 @@
+BEA_Detail,R_CA_k,R_US_k,Source
+327400,785303,11952232,"Published NAICS 3274 aggregate (lime and gypsum), same scope as BEA 327400; NAICS 327420 is withheld for CA"
+331110,0,129831729,"NAICS 331110 is absent from the CA file and 3312+3313+3314+3315 equals the 331 total, so CA primary iron and steel output is zero"
